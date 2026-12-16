@@ -7,7 +7,7 @@ This is where I do my independent research in public: small, honest first passes
 **Current work**
 - **[Fraud Model Governance](https://github.com/andyherbin/fraud-model-governance)** *(work in progress)*: a model risk committee–style governance review of a real-time card fraud model built on real transaction data. Use-case tiering, validation, customer impact and fairness review, and monitoring for adversarial adaptation, mapped to NIST AI RMF and bank model risk management practice
 - **[City of Jacksonville AI Threat Model](https://github.com/andyherbin/coj-ai-threat-model)**: an outside-in assessment of how a city government's AI use could fail or be exploited, built from public sources. Key judgments, a CRISC-style risk register, and mappings to OWASP LLM Top 10 (2026), MITRE ATLAS and NIST AI RMF
-- **[State AI Governance War Game](https://github.com/andyherbin/radical-optionality-wargame)**: a multi-method war game (matrix game, red team, Monte Carlo robustness model) on how U.S. states can prepare for AI under deep uncertainty, with an open model and data
+- **[State AI Governance War Game](https://github.com/andyherbin/state-ai-governance-wargame)**: a multi-method war game (matrix game, red team, Monte Carlo robustness model) on how U.S. states can prepare for AI under deep uncertainty, with an open model and data
 
 **Interests:** AI governance · model risk management · AI risk and incident response · war gaming and scenario planning · trust and safety · decision making under uncertainty · threat modeling
 
